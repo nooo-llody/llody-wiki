@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>劳埃德大师wiki</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+    <link rel="icon" href="/image/logo.svg" type="image/svg+xml" />
+</head>
+
+<body>
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" id="backToTop" class="back-top-btn" data-pagefind-ignore >
+        ↑ 顶部
+    </button>    
+    <div id="fixed-nav-wrapper" data-pagefind-ignore >
+        <nav class="navbar" id="navbar">
+            <div class="navbar-brand">
+                        <a href="javascript:void(0)" id="sidebarTrigger" class="sb-trigger" aria-label="打开侧边栏" title="打开侧边栏">
+                    <img src="/image/llody_icon_1.png" width="50" height="50" alt="劳">
+                  </a>
+                <span>劳埃德大师</span>
+            </div>
+            <ul class="navbar-links">
+
+                <li><a href="/index.html" class="active">首页</a></li>
+                <li><a href="/navigation_bar/about.html">关于我们</a></li>
+                <li><a href="/navigation_bar/art.html">艺术展示</a></li>
+                <li><a href="/navigation_bar/contact.html">联系我们</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div id="search"></div>
+
+
+                <button class="customize-btn" id="togglePanel">
+                    <span>个性化页面</span>
+                </button>
+            </div>
+        </nav>
+        <div class="customize-panel" id="customPanel">
+            <h3>
+                个性化设置
+                <button class="close-panel-btn" id="closePanelBtn">✕</button>
+            </h3>
+            <div class="ctrl-group">
+                <label>背景色 <span class="value-display" id="bgDisplay">#f7f9fc</span></label>
+                <input type="color" id="bgColor" value="#f7f9fc" />
+            </div>
+            <div class="ctrl-group">
+                <label>文字颜色 <span class="value-display" id="textDisplay">#1a2332</span></label>
+                <input type="color" id="textColor" value="#1a2332" />
+            </div>
+            <div class="ctrl-group">
+                <label>标题颜色 <span class="value-display" id="headingDisplay">#0a1220</span></label>
+                <input type="color" id="headingColor" value="#0a1220" />
+            </div>
+            <div class="ctrl-group">
+                <label>主色（按钮、表头） <span class="value-display" id="primaryDisplay">#3b7fbd</span></label>
+                <input type="color" id="primaryColor" value="#3b7fbd" />
+            </div>
+            <div class="ctrl-group">
+                <label>链接颜色 <span class="value-display" id="accentDisplay">#1f5a8e</span></label>
+                <input type="color" id="accentColor" value="#1f5a8e" />
+            </div>
+            <div class="ctrl-group">
+                <label>边框颜色 <span class="value-display" id="borderDisplay">#c0cfde</span></label>
+                <input type="color" id="borderColor" value="#c0cfde" />
+            </div>
+            <div class="ctrl-group">
+                <label>字体大小 <span class="value-display" id="fontSizeDisplay">16px</span></label>
+                <input type="range" id="fontSize" min="12" max="24" value="16" step="1" />
+            </div>
+            <div class="ctrl-group">
+                <label>圆角大小 <span class="value-display" id="radiusDisplay">6px</span></label>
+                <input type="range" id="borderRadius" min="0" max="20" value="6" step="1" />
+            </div>
+<!-- ===== 新拟态设置（折叠区） ===== -->
+<div class="ctrl-group neu-section">
+    <label class="neu-toggle-label">
+      <input type="checkbox" id="neuToggle">
+      <span class="neu-toggle-text">启用新拟态模式</span>
+    </label>
+  
+    <!-- 以下 3 项只在启用后展开显示 -->
+    <div class="neu-options" id="neuOptions">
+      <div class="ctrl-group">
+        <label>高光强度 <span class="value-display" id="neuLightDisplay">90%</span></label>
+        <input type="range" id="neuLight" min="0" max="100" value="90" step="5">
+      </div>
+      <div class="ctrl-group">
+        <label>阴影强度 <span class="value-display" id="neuDarkDisplay">18%</span></label>
+        <input type="range" id="neuDark" min="0" max="50" value="18" step="2">
+      </div>
+      <div class="ctrl-group">
+        <label>浮雕深度 <span class="value-display" id="neuDistDisplay">6px</span></label>
+        <input type="range" id="neuDist" min="2" max="14" value="6" step="1">
+      </div>
+    </div>
+  </div>
+            <button class="reset-btn" id="resetCustom">↺ 恢复默认</button>
+            <p style="font-size:0.75rem; opacity:0.6; margin-top:12px;"> 设置会自动保存到浏览器</p>
+        </div>
+    </div>
+
+    <!-- 这里写全部的内容。知道吧，。 -->
+    <main id="main-content">
+        <br>
+        <h1>十分之七</h1>
+        <p>恶俗猎奇改邪归正小子，？</p>
+        <br>
+        <p>本文作者：<a href="/character/shi_fen_zhi_qi.html">shi_fen_zhi_qi（QQ：2640059415）</a><span hidden data-pagefind-filter="author:十分之七"></span>
+<span hidden data-pagefind-meta="author:十分之七"></span></p>
+    </main>
+    <br>
+    <hr>
+    <br>
+
+    <div class="toc">
+        <h2> 目录</h2>
+        <ul>
+            <li><a href="#shi_fen_zhi_qi-1">基本资料</a></li>
+            <li><a href="#shi_fen_zhi_qi-2">人物简介</a></li>
+            <li><a href="#shi_fen_zhi_qi-3">人物生平</a></li>
+            <li><a href="#shi_fen_zhi_qi-4">账号状态</a></li>
+            <li><a href="#shi_fen_zhi_qi-5">网络影响</a></li>
+            <li><a href="#shi_fen_zhi_qi-6">相关事件</a></li>
+        </ul>
+    </div>
+    
+    <h3 id="shi_fen_zhi_qi-1">基本资料</h3>
+
+<table border="1">
+    <tr>
+        <th>
+            项目
+        </th>
+        <th>
+            内容
+        </th>
+    </tr>
+    <tr>
+        <td>
+            名称
+        </td>
+        <td>
+           十分之七
+        </td>
+    </tr>
+    <tr>
+        <td>
+            职业
+        </td>
+        <td>
+            学生
+        </td>
+    </tr>
+    
+</table>
+
+
+
+    <br>
+    <h3 id="shi_fen_zhi_qi-2">人物简介</h3>
+    <hr>
+    <p>黑金深渊暗焰只就的永夜冥域最高裁决者·黑锋噬影踏碎星河虚妄的虚空唤魔者玄铁烈爪撕裂次元裂缝的黯灭神犬·守誓于混沌终焉的黑甲战獒·啃筮诸界混沌的洪荒寂灭独行者·暗刃破界的万军辟易狂怒战灵混焉执掌毁灭的黑焰帝王·断岳吞江碾碎诸界法则的寂灭·洪荒焚天独霸虚空的黯灭·诸界臣服的暗黑创世者·玄夜焚天踏平神域的狂怒万军辟易咬碎宿命的钢骨烈犬之王.裂空碎星击穿次元的冥域狂狼雷破军弑神灭魔的战魂之主.暗血獠牙撕裂时空的钢甲神犬·次元裂逢征战无尽的裂空碎星者·万域狼烟中崛起的暗黑战神·黑锋破界踏碎虚妄的噬影獒王·永夜冥域守誓的玄铁烈爪征战者·超级无敌雷霆恶魂</p>
+    <br>
+    <br>
+
+    <h3 id="shi_fen_zhi_qi-3">人物生平</h3>
+    <hr>
+<p>
+    不知道。
+    </p>
+
+    <br>
+    <br>
+    <script src="/js/theme.js"></script>
+    <script src="/js/sidebar.js"></script>
+    <script src="/pagefind/pagefind-ui.js"></script>
+    <script>
+        new PagefindUI({ 
+            element: "#search",
+        });
+    </script>
+<span hidden data-pagefind-filter="year:2026"></span>
+<span hidden data-pagefind-filter="month:8"></span>
+<span hidden data-pagefind-filter="day:6"></span>
+<span hidden data-pagefind-meta="date:2026-08-06"></span>
+<span hidden data-pagefind-sort="date" data-pagefind-sort-attribute="content">2026-08-06</span>
+</body>
+</html>
